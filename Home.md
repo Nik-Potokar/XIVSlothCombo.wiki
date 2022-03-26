@@ -1,4 +1,4 @@
-Welcome to the XIVComboWayTooAkiiified wiki!
+Welcome to the XIVSlothCombo wiki!
 
 ### Build:
 
@@ -6,4 +6,4 @@ Pushing anything to the main branch will result in an automatic build being perf
 
 ### Deploy:
 
-Pushing anything to the main branch with the [PUSH] tag will deploy the new version to the repo. Make sure to update the version number in the `XIVComboWayTooAkiiified/XivComobAkified.json` file.
+Pushing anything to the main branch with the [PUSH] tag will deploy the new version to the repo. Make sure to update the version number in the `XIVSlothCombo/XIVSlothCombo.csproj` file.
